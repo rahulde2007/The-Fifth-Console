@@ -1,0 +1,20 @@
+html, body { margin: 0; background: #00d9ff; overscroll-behavior: none; }
+#stage { position: fixed; inset: 0; z-index: 1; width: 100%; height: 100lvh; display: block; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+#stage.dragging { cursor: grabbing; }
+html { scrollbar-color: #ffffff #0657da; scrollbar-width: thin; }
+
+/* The TV's video sits under the canvas and shows through its glass. */
+#tv { position: fixed; top: 0; left: 0; z-index: 0; transform-origin: 0 0; pointer-events: none; }
+#tv iframe { display: block; border: 0; }
+
+/* Section heights drive the scroll; the canvas draws what you see in them. */
+section { height: 100lvh; overflow: hidden; }
+#about { height: 50lvh; }
+#room { height: 200lvh; } /* the second screen of it is the move towards the TV */
+section > *, article { opacity: 0; }
+#fallback:not([hidden]) { position: fixed; inset: 0; z-index: 2; display: grid; place-items: center; margin: 0; background: #0657da; color: #ffffff; font: 800 clamp(2rem, 8vw, 7rem) system-ui, sans-serif; letter-spacing: -0.04em; }
+
+/* Video credit: real text, above the canvas, at the very end of the page. */
+#room { position: relative; }
+#room a { position: absolute; right: 24px; bottom: 18px; z-index: 2; opacity: .75; color: #fff; font: 600 12px "Host Grotesk", system-ui, sans-serif; text-decoration: none; }
+#room a:hover, #room a:focus-visible { opacity: 1; text-decoration: underline; }

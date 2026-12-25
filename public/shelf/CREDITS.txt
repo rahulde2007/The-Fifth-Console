@@ -1,0 +1,10 @@
+3D models on the last page, all from Sketchfab under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Changed: geometry and textures compressed, screen of the PSP replaced.
+
+"Playstation 1" by Ceki - https://sketchfab.com/3d-models/96bed8283f2940d7bb4b1866ab0637a2
+"PlayStation 2" by Artem P - https://sketchfab.com/3d-models/99d0c0c7f024430ca1c6179a07d85ffa
+"Sony PSP" by Ilya Ostrovsky - https://sketchfab.com/3d-models/dca89d10ec304d0cab76837750df7761
+"Dualshock4" by TAIGA-ZOE - https://sketchfab.com/3d-models/5847c46f117348e89b8aa7a0c7010cc3
+"Playstation VR" by Eternal Realm - https://sketchfab.com/3d-models/645bb34486a54e618247c51c98f56205
+
+PlayStation is a trademark of Sony Interactive Entertainment. Unofficial fan project.
